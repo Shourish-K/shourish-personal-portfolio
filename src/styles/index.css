@@ -1,11 +1,6 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+@import "tailwindcss";
 
-body {
-  font-family: "Space Grotesk", sans-serif;
-  background: #070B16;
-  color: #E8ECF5;
+@theme {
+  /*Custom Font Utilities*/
+  --font-grotesk: "Space Grotesk", sans-serif;
 }
