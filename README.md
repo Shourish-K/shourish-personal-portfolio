@@ -9,7 +9,7 @@ Personal portfolio website showcasing my work in data science, machine learning 
 - React
 - TypeScript
 - Vite
-- CSS
+- TailwindCSS
 
 ## Contact
 
