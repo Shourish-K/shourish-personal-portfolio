@@ -2,7 +2,8 @@
 
 @theme {
   /*----Custom Font Utilities----*/
-  --font-grotesk: "Space Grotesk", sans-serif;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-body: "Space Grotesk", system-ui, sans-serif;
 
   /*----Custom Color Utilities----*/
 
