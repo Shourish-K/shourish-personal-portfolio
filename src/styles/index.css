@@ -1,4 +1,12 @@
 @import "tailwindcss";
+@import "./logo.css";
+
+/* Smooth scrolling for in-page links (logo → top, nav → sections) */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
 
 @theme {
   /*----Custom Font Utilities----*/

@@ -5,7 +5,7 @@ function App(): JSX.Element {
 
   return (
     <>
-      <Navbar/>
+      <Navbar />
     </>
   )
 }
