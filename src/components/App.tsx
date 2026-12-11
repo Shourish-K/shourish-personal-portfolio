@@ -1,9 +1,11 @@
+import type { JSX } from 'react'
+import Navbar from './Navbar'
 
-function App() {
+function App(): JSX.Element {
 
   return (
     <>
-      <h1>Hello World!</h1>
+      <Navbar />
     </>
   )
 }

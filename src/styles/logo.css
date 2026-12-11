@@ -1,0 +1,31 @@
+/*----Logo animations----*/
+@theme {
+  --animate-logo-glitch: logo-glitch 400ms steps(1) 1;
+
+  @keyframes logo-glitch {
+    0% {
+      transform: translate(0, 0);
+      box-shadow: 3px 3px 0 var(--color-cyan);
+    }
+
+    25% {
+      transform: translate(-1px, 1px);
+      box-shadow: -3px 2px 0 var(--color-cyan);
+    }
+
+    50% {
+      transform: translate(1px, -1px);
+      box-shadow: 2px -3px 0 var(--color-cyan);
+    }
+
+    75% {
+      transform: translate(-1px, -1px);
+      box-shadow: -2px -2px 0 var(--color-cyan);
+    }
+
+    100% {
+      transform: translate(0, 0);
+      box-shadow: 3px 3px 0 var(--color-cyan);
+    }
+  }
+}
