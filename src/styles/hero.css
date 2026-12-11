@@ -1,0 +1,6 @@
+@utility hero-grid {
+    background-image:
+        linear-gradient(rgb(232 236 245 / 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(232 236 245 / 0.06) 1px, transparent 1px);
+    background-size: 72px 72px;
+}
