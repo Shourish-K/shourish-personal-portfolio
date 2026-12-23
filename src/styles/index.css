@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./logo.css";
+@import "./hero.css";
 
 /* Smooth scrolling for in-page links (logo → top, nav → sections) */
 @media (prefers-reduced-motion: no-preference) {
