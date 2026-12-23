@@ -3,7 +3,7 @@ import type { JSX, MouseEvent } from 'react'
 // Style variables
 const sectionStyle: string = "group hero-grid relative flex min-h-[calc(100dvh-200px)] items-center px-8 md:pl-24 lg:pl-40 xl:pl-56 2xl:pl-72"
 const gridGlowStyle: string = "hero-grid-glow pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-const nameStyle: string = "flex flex-col font-extrabold font-display text-[clamp(68px,11vw,148px)] text-fg leading-[0.88] tracking-[-0.04em]"
+const nameStyle: string = "flex flex-col font-extrabold font-display text-[clamp(68px,8vw,148px)] text-fg leading-[0.88] tracking-[-0.04em]"
 const descriptionStyle: string = "font-body font-normal text-[clamp(16px,2.6vw,42px)] leading-[1.22] tracking-[-0.01em] text-fg"
 const workButtonStyle: string = "self-start px-[1.6em] py-[0.8em] rounded-sm border-2 border-fg font-semibold text-fg bg-bg shadow-[4px_4px_0_var(--color-yellow)] transition-all hover:translate-x-[2px] hover:translate-y-[2px] hover:border-bg hover:border-t-fg hover:border-l-fg hover:bg-yellow hover:text-bg hover:shadow-[3px_3px_0_var(--color-cyan)] active:translate-x-[5px] active:translate-y-[5px] active:shadow-none"
 

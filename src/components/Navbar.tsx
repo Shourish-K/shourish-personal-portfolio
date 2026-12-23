@@ -1,4 +1,4 @@
-import type { JSX } from "react";
+import { useEffect, useState, type JSX } from "react";
 import Logo from "./Logo";
 
 // Type variables
@@ -6,6 +6,11 @@ type NavItem = {
     label: string;
     href: string;
 };
+
+type HamburgerProps = {
+    isOpen: boolean;
+    onToggle: () => void;
+}
 
 // Style variables
 const navStyle: string = "flex justify-between gap-8 sticky top-0 border-b-5 border-b-yellow bg-nav px-8 py-6"
@@ -32,17 +37,67 @@ function NavListItems(): JSX.Element {
     </>)
 }
 
+function Hamburger({ isOpen, onToggle }: HamburgerProps): JSX.Element {
+
+    return (<>
+        <button
+            type="button"
+            onClick={onToggle}
+            className="group relative flex size-11 flex-col items-end justify-center gap-1.5 rounded-sm border-2 border-fg px-2"
+        >
+            {/* Hamburger Menu Asset */}
+            {/* Top bar */}
+            <span
+                className={`block h-0.5 bg-fg transition-all duration-300 ${isOpen ? "w-6 translate-y-2 rotate-45" : "w-6"}`}
+            />
+            {/* Middle bar (yellow) */}
+            <span
+                className={`block h-0.5 bg-yellow transition-all duration-300 ${isOpen ? "w-0 opacity-0" : "w-4 group-hover:w-6"}`}
+            />
+            {/* Bottom bar */}
+            <span
+                className={`block h-0.5 bg-fg transition-all duration-300 ${isOpen ? "w-6 -translate-y-2 -rotate-45" : "w-5 group-hover:w-6"}`}
+            />
+        </button>
+    </>)
+
+}
+
+function HamburgerMenu(): JSX.Element {
+    return (
+        <div className="flex flex-col gap-5">
+            <ul className="flex flex-col gap-5">
+                {navItems.map((navItem: NavItem): JSX.Element =>
+                    <li key={navItem.href}>
+                        <a href={navItem.href} className={navLinkStyle}>{navItem.label}</a>
+                    </li>)}
+            </ul>
+            <a href="/resume.pdf" className={`${resumeDownloadStyle} self-start`}>
+                Résumé PDF <span>↓</span>
+            </a>
+        </div>
+    );
+}
+
 function Navbar(): JSX.Element {
+
+    // State variable to track if menu is open
+    const [isOpen, setIsOpen] = useState<boolean>(false);
+
     return (
         <>
             <nav className={navStyle}>
                 <Logo />
-                <div className="flex items-center gap-7">
+                <div className="hidden items-center gap-7 lg:flex">
                     <NavListItems />
                     <a href="/resume.pdf" className={resumeDownloadStyle}>
                         Résumé PDF <span>↓</span>
                     </a>
                 </div>
+                <div className="lg:hidden">
+                    <Hamburger isOpen={isOpen} onToggle={() => setIsOpen(!isOpen)} />
+                </div>
+                {isOpen && <HamburgerMenu />}
             </nav>
         </>
     );
