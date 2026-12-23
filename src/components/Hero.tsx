@@ -34,7 +34,7 @@ function Hero(): JSX.Element {
                         <a href="#work" className={workButtonStyle}>
                             See my work <span>↓</span>
                         </a>
-                        <a href="/resume.pdf" className="underline decoration-yellow underline-offset-8 transition-all duration-200 hover:text-yellow hover:decoration-cyan hover:underline-offset-10">
+                        <a href="/resume.pdf" className="underline decoration-yellow underline-offset-8 transition-all duration-200 hover:text-yellow hover:decoration-cyan hover:underline-offset-6">
                             Download résumé
                         </a>
                     </div>
